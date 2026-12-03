@@ -2,7 +2,7 @@
 
 Davidson Open University
 
-These are the eight practical lab notebooks for **CSC 203 Discrete Structures**. Each lab goes with one Study Session in the Moodle course. You run them in your web browser with **Google Colab** (free, nothing to install) or offline on your own computer with **Jupyter**.
+These are the five practical lab notebooks for **CSC 203 Discrete Structures**. Each lab goes with one Study Session in the Moodle course. You run them in your web browser with **Google Colab** (free, nothing to install) or offline on your own computer with **Jupyter**.
 
 ## The labs
 
@@ -11,11 +11,10 @@ These are the eight practical lab notebooks for **CSC 203 Discrete Structures**.
 | Lab 1: Sets in Python | Study Session 1: Set Theory | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab1-Sets-in-Python.ipynb) |
 | Lab 2: Testing Claims and Checking Proofs | Study Session 2: Proofs and Induction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab2-Testing-Claims-and-Checking-Proofs.ipynb) |
 | Lab 3: Truth Tables in Python | Study Session 3: Logic | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab3-Truth-Tables-in-Python.ipynb) |
-| Lab 4: Partial Orders, Lattices and Boolean Algebra | Study Session 4: Boolean Algebra and Lattices | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab4-Partial-Orders-Lattices-and-Boolean-Algebra.ipynb) |
-| Lab 5: Graphs with NetworkX | Study Session 5: Graph Theory | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab5-Graphs-with-NetworkX.ipynb) |
-| Lab 6: Matrices with NumPy | Study Session 6: Matrices and Determinants | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab6-Matrices-with-NumPy.ipynb) |
-| Lab 7: Counting by Computer | Study Session 7: Applications to Counting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab7-Counting-by-Computer.ipynb) |
-| Lab 8: Probability Generating Functions with SymPy | Study Session 8: Discrete Probability Generating Function | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab8-Probability-Generating-Functions-with-SymPy.ipynb) |
+| Lab 4: Counting by Computer | Study Session 4: Applications to Counting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab4-Counting-by-Computer.ipynb) |
+| Lab 5: Probability Generating Functions with SymPy | Study Session 5: Discrete Probability Generating Function | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/csc203-labs/blob/main/notebooks/CSC203-Lab5-Probability-Generating-Functions-with-SymPy.ipynb) |
+
+The `notebooks/retired` folder keeps the labs for study sessions that are no longer part of the course.
 
 ## What is in each lab
 
